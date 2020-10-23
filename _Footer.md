@@ -1,0 +1,1 @@
+&copy; <strong>Klaus Madeira</strong> 2020.&#9749;
